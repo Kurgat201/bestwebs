@@ -66,7 +66,7 @@
   <div class="category">
     <h2>Web List📍</h2>
     <ul>
-      <li><a href="https://www.wolframalpha.com" target="_blank">1.Wolgram_Alpha</a></li>
+      <li><a href="https://www.wolframalpha.com" target="_blank">1.Wolfram_Alpha</a></li>
       <li><a href="https://www.typingclub.com" target="_blank">2.Typing_Club</a></li>
       <li><a href="https://www.codedex.io" target="_blank">3.Codedex</a></li>
       <li><a href="https://www.ifixit.com" target="_blank">4.Ifixit</a></li>
